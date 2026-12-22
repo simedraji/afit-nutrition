@@ -1,0 +1,15 @@
+.header-logo-art {
+  display: block;
+  position: relative;
+  width: 100%;
+  line-height: 0;
+}
+.header-logo-art .header-logo-white {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  filter: brightness(0) invert(1);
+  clip-path: polygon(0 0, 41.875% 0, 21.875% 79.6%, 0 79.6%);
+  pointer-events: none;
+}
